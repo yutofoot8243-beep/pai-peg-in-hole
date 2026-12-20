@@ -1,0 +1,8 @@
+mujoco>=4.0  # mj_fullM の引数順が 3.x と異なる
+gymnasium>=1.0
+stable-baselines3>=2.4
+matplotlib
+imageio
+imageio-ffmpeg
+pillow
+tensorboard

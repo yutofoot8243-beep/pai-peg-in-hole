@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+third_party/
+runs/
+results/**/*.npz
+results/demo/_preview.png
+HANDOFF.md
+results/final_video.mp4
+!results/train/
+!results/train/evaluations.npz

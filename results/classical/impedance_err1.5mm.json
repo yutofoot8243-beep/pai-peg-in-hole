@@ -1,0 +1,10 @@
+{
+  "mode": "impedance",
+  "est_err_mm": [
+    1.5,
+    0.0
+  ],
+  "success": false,
+  "depth_mm": 0.0,
+  "max_force_N": 37.5
+}
